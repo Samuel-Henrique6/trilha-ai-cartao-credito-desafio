@@ -1,0 +1,4 @@
+## Ignorar pastas de build (arquivos gerados automaticamente)
+
+[Bb]in/
+[Oo]bj/
